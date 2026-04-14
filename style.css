@@ -1,0 +1,105 @@
+body{
+    font-family: Arial; /*Define a font do teto*/
+background: #f0f2f5; /*Cor do fundo Cinza claro*/
+margin: 0;/*Remove as margens padrão ao navegador*/ 
+}
+/*TOPO:Estiliza cabeçalho azul no topo*/
+/*Container estilo ceular*/
+.container {
+    max-width: 420px;
+    margin: auto; /*centralizar*/
+    padding: 0 10px;
+}
+
+.Topo{    
+    background:#320246 ;
+    color: white;
+    padding: 20px;/*Espaçamento interno para não grudar nas bordas*/
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+    .saldo {
+        background: #320246;
+        color: rgb(248, 239, 246);
+        margin: 20px;
+        padding: 20px;
+        border-radius: 15px;
+    
+   /* Flexbox*/
+    display: flex; 
+    justify-content: space-between;
+    align-items:center;
+
+    }
+
+
+     .acoes { 
+          /* Flexbox*/
+          display: flex;
+          gap:10px;
+          margin-bottom: 20px;
+      }   
+
+      button{
+        flex: 1; /*divide espaço igualmente*/
+        padding: 15px;
+        background: #0066ff;
+        color: hsl(282, 87%, 15%);
+        border:none;
+        border-radius: 10px;
+        font-weight: bold;
+        cursor: pointer;
+
+      } 
+      
+   
+    
+    .transacoes {
+    margin-bottom: 20px; /*Espaço abaixo do bloco*/
+    }
+    
+    
+    .item {
+        background-color: white;
+       margin-bottom: 10px;
+        padding: 15px;
+        border-radius: 10px;
+
+        display:flex; /*Alinha descrição e valor lado a lado*/ 
+        justify-content: space-between; /*Um texto fica de cada lado*/
+    }
+
+        .card {
+            background:white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+   }
+   .destaque {
+    background: #fdf2ff;
+   border: 1px solid #e5b8ff;  
+   }
+
+   @media (max-width:60px) { /*Define que as regras serao aplicadas e telas comm largura maxima de 600px que é compativel para celular*/
+     
+    .container {/*Seleciona o elemento container*/
+        max-width: 100%;
+    }
+    
+    .acoes{ /*Mudar a direção d FlexBox ´para a coluna
+        fazendo os bote ficarm um por baixo do outro*/
+        flex-direction: column /*Empilha os botoes no celular*/
+    }  
+
+    .saldo {
+    flex-direction: column; /*Empilha saldo e valor*/
+    align-items: flex-start; /*Alinha a esquerda*/
+    gap: 8px; /*Espaço entre as linhas*/
+    }
+
+    .item {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
